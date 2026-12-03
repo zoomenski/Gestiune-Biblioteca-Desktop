@@ -1,5 +1,76 @@
-<<<<<<< HEAD
-# Gestiune Biblioteca Desktop
-=======
 # Gestiune-Biblioteca-Desktop
->>>>>>> e3e0959c2af4c446a226123b97133d9d0fad678d
+
+## 1. Descrierea proiectului
+
+Gestiune Biblioteca Desktop este o aplicație destinată gestionării unei biblioteci. Aceasta permite evidența cărților, cititorilor și împrumuturilor.
+
+## 2. Obiectivele aplicației
+
+- Gestionarea cărților.
+- Evidența cititorilor.
+- Înregistrarea împrumuturilor.
+- Evidența returnării cărților.
+
+## 3. Structura proiectului
+
+- `docs/` – documentația proiectului.
+- `diagrams/` – diagrame UML.
+- `prototype/` – prototipul aplicației.
+- `README.md` – prezentarea proiectului.
+
+## 4. Arhitectura modulară
+
+```text
+             APLICAȚIE DESKTOP
+                     |
+       +-------------+-------------+
+       |             |             |
+   Modul Cărți  Modul Cititori  Modul Împrumuturi
+       |             |             |
+       +-------------+-------------+
+                     |
+                Baza de date
+```
+
+## 5. Diagrama UML
+
+```mermaid
+classDiagram
+    class Carte {
+        int idCarte
+        string titlu
+        string autor
+    }
+
+    class Cititor {
+        int idCititor
+        string nume
+        string prenume
+    }
+
+    class Imprumut {
+        int idImprumut
+        string dataImprumut
+        string dataReturnare
+    }
+
+    Cititor "1" --> "*" Imprumut
+    Carte "1" --> "*" Imprumut
+```
+
+## 6. Prototip Figma
+  
+
+## 7. Tehnologii utilizate
+
+- Git
+- GitHub
+- Figma
+- Markdown
+
+## 8. Controlul versiunilor
+
+- `main` – ramura principală.
+- `feature-prototype-uml` – ramura pentru prototip și diagrama UML.
+
+Modificările au fost integrate în ramura principală prin Pull Request.
