@@ -59,7 +59,7 @@ classDiagram
 ```
 
 ## 6. Prototip Figma
-  
+  https://www.figma.com/design/7BsGv5Va7EEbepHPCLK2td/Untitled?node-id=0-1&t=gP0SIizshZTHP2Nk-1
 
 ## 7. Tehnologii utilizate
 
