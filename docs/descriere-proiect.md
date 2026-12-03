@@ -1,1 +1,1 @@
-Descrierea proiectului
+Descrierea proiectului Gestiune Biblioteca Desktop
